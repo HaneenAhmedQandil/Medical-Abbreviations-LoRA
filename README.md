@@ -41,7 +41,7 @@ We also compared the model's internal representation of an abbreviation with tha
 
 Built by a team of four, including Haneen Ahmed Qandil.
 
-**Haneen's part:** the literature review, and preparing the IEEE-format paper.
+**Haneen's part:** worked on preparing the training data, fine-tuning the model with LoRA, and evaluating it before and after. Also did the literature review and prepared the IEEE-format paper.
 
 ## Contact
 
